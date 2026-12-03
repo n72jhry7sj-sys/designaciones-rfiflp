@@ -12289,5 +12289,77 @@
     "official_url": "https://www.fiflp.com/pnfg/NPcd/NFG_CmpPartido?CodActa=289400&cod_primaria=1000120",
     "date": "18-10-2026",
     "verified_at": "2026-12-03T04:18:57+00:00"
+  },
+  "280994": {
+    "validated": true,
+    "yellow_cards_count": 2,
+    "red_cards_count": 1,
+    "cards_validation": "Colores explícitos en atributos de imágenes",
+    "official_url": "https://www.fiflp.com/pnfg/NPcd/NFG_CmpPartido?CodActa=280994&cod_primaria=1000120",
+    "date": "17-10-2026",
+    "verified_at": "2026-12-03T09:26:30+00:00"
+  },
+  "272154": {
+    "validated": true,
+    "yellow_cards_count": 7,
+    "red_cards_count": 0,
+    "cards_validation": "Colores explícitos en atributos de imágenes",
+    "official_url": "https://www.fiflp.com/pnfg/NPcd/NFG_CmpPartido?CodActa=272154&cod_primaria=1000120",
+    "date": "17-10-2026",
+    "verified_at": "2026-12-03T09:26:31+00:00"
+  },
+  "278520": {
+    "validated": true,
+    "yellow_cards_count": 1,
+    "red_cards_count": 0,
+    "cards_validation": "Colores explícitos en atributos de imágenes",
+    "official_url": "https://www.fiflp.com/pnfg/NPcd/NFG_CmpPartido?CodActa=278520&cod_primaria=1000120",
+    "date": "17-10-2026",
+    "verified_at": "2026-12-03T09:26:32+00:00"
+  },
+  "268369": {
+    "validated": true,
+    "yellow_cards_count": 5,
+    "red_cards_count": 1,
+    "cards_validation": "Colores explícitos en atributos de imágenes",
+    "official_url": "https://www.fiflp.com/pnfg/NPcd/NFG_CmpPartido?CodActa=268369&cod_primaria=1000120",
+    "date": "17-10-2026",
+    "verified_at": "2026-12-03T09:26:33+00:00"
+  },
+  "268677": {
+    "validated": true,
+    "yellow_cards_count": 2,
+    "red_cards_count": 1,
+    "cards_validation": "Colores explícitos en atributos de imágenes",
+    "official_url": "https://www.fiflp.com/pnfg/NPcd/NFG_CmpPartido?CodActa=268677&cod_primaria=1000120",
+    "date": "17-10-2026",
+    "verified_at": "2026-12-03T09:26:33+00:00"
+  },
+  "279364": {
+    "validated": true,
+    "yellow_cards_count": 3,
+    "red_cards_count": 0,
+    "cards_validation": "Colores explícitos en atributos de imágenes",
+    "official_url": "https://www.fiflp.com/pnfg/NPcd/NFG_CmpPartido?CodActa=279364&cod_primaria=1000120",
+    "date": "17-10-2026",
+    "verified_at": "2026-12-03T09:26:34+00:00"
+  },
+  "282313": {
+    "validated": true,
+    "yellow_cards_count": 1,
+    "red_cards_count": 0,
+    "cards_validation": "Colores explícitos en atributos de imágenes",
+    "official_url": "https://www.fiflp.com/pnfg/NPcd/NFG_CmpPartido?CodActa=282313&cod_primaria=1000120",
+    "date": "17-10-2026",
+    "verified_at": "2026-12-03T09:26:34+00:00"
+  },
+  "278701": {
+    "validated": true,
+    "yellow_cards_count": 2,
+    "red_cards_count": 0,
+    "cards_validation": "Colores explícitos en atributos de imágenes",
+    "official_url": "https://www.fiflp.com/pnfg/NPcd/NFG_CmpPartido?CodActa=278701&cod_primaria=1000120",
+    "date": "17-10-2026",
+    "verified_at": "2026-12-03T09:26:35+00:00"
   }
 }
