@@ -1,34 +1,34 @@
 {
-  "cursor": 353,
+  "cursor": 393,
   "total_unique_games": 4309,
-  "checked_this_run": 33,
-  "verified_this_run": 0,
+  "checked_this_run": 32,
+  "verified_this_run": 4,
   "network_errors": 0,
-  "verified_total": 1643,
-  "last_checked_at": "2026-12-06T11:05:40+00:00",
+  "verified_total": 1647,
+  "last_checked_at": "2026-12-06T12:00:40+00:00",
   "samples": [
     {
-      "code": "284853",
+      "code": "282468",
       "reason": "Sin ficha completa o sección Tarjetas",
       "card_icon_examples": []
     },
     {
-      "code": "286403",
+      "code": "284851",
       "reason": "Sin ficha completa o sección Tarjetas",
       "card_icon_examples": []
     },
     {
-      "code": "277071",
+      "code": "263828",
       "reason": "Sin ficha completa o sección Tarjetas",
       "card_icon_examples": []
     },
     {
-      "code": "286465",
+      "code": "291425",
       "reason": "Sin ficha completa o sección Tarjetas",
       "card_icon_examples": []
     },
     {
-      "code": "283242",
+      "code": "285398",
       "reason": "Sin ficha completa o sección Tarjetas",
       "card_icon_examples": []
     }
