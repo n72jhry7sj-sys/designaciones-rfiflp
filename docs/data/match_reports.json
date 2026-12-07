@@ -15565,5 +15565,104 @@
     "official_url": "https://www.fiflp.com/pnfg/NPcd/NFG_CmpPartido?CodActa=289389&cod_primaria=1000120",
     "date": "31-10-2026",
     "verified_at": "2026-12-07T17:44:09+00:00"
+  },
+  "279381": {
+    "validated": true,
+    "yellow_cards_count": 6,
+    "red_cards_count": 1,
+    "cards_validation": "Colores explícitos en atributos de imágenes",
+    "official_url": "https://www.fiflp.com/pnfg/NPcd/NFG_CmpPartido?CodActa=279381&cod_primaria=1000120",
+    "date": "30-10-2026",
+    "verified_at": "2026-12-07T18:44:19+00:00"
+  },
+  "263544": {
+    "validated": true,
+    "yellow_cards_count": 2,
+    "red_cards_count": 0,
+    "cards_validation": "Colores explícitos en atributos de imágenes",
+    "official_url": "https://www.fiflp.com/pnfg/NPcd/NFG_CmpPartido?CodActa=263544&cod_primaria=1000120",
+    "date": "30-10-2026",
+    "verified_at": "2026-12-07T18:44:20+00:00"
+  },
+  "288739": {
+    "validated": true,
+    "yellow_cards_count": 5,
+    "red_cards_count": 0,
+    "cards_validation": "Colores explícitos en atributos de imágenes",
+    "official_url": "https://www.fiflp.com/pnfg/NPcd/NFG_CmpPartido?CodActa=288739&cod_primaria=1000120",
+    "date": "30-10-2026",
+    "verified_at": "2026-12-07T18:44:20+00:00"
+  },
+  "292125": {
+    "validated": true,
+    "yellow_cards_count": 3,
+    "red_cards_count": 1,
+    "cards_validation": "Colores explícitos en atributos de imágenes",
+    "official_url": "https://www.fiflp.com/pnfg/NPcd/NFG_CmpPartido?CodActa=292125&cod_primaria=1000120",
+    "date": "30-10-2026",
+    "verified_at": "2026-12-07T18:44:21+00:00"
+  },
+  "267721": {
+    "validated": true,
+    "yellow_cards_count": 3,
+    "red_cards_count": 1,
+    "cards_validation": "Colores explícitos en atributos de imágenes",
+    "official_url": "https://www.fiflp.com/pnfg/NPcd/NFG_CmpPartido?CodActa=267721&cod_primaria=1000120",
+    "date": "30-10-2026",
+    "verified_at": "2026-12-07T18:44:21+00:00"
+  },
+  "269169": {
+    "validated": true,
+    "yellow_cards_count": 6,
+    "red_cards_count": 0,
+    "cards_validation": "Colores explícitos en atributos de imágenes",
+    "official_url": "https://www.fiflp.com/pnfg/NPcd/NFG_CmpPartido?CodActa=269169&cod_primaria=1000120",
+    "date": "30-10-2026",
+    "verified_at": "2026-12-07T18:44:22+00:00"
+  },
+  "268127": {
+    "validated": true,
+    "yellow_cards_count": 3,
+    "red_cards_count": 0,
+    "cards_validation": "Colores explícitos en atributos de imágenes",
+    "official_url": "https://www.fiflp.com/pnfg/NPcd/NFG_CmpPartido?CodActa=268127&cod_primaria=1000120",
+    "date": "30-10-2026",
+    "verified_at": "2026-12-07T18:44:23+00:00"
+  },
+  "266462": {
+    "validated": true,
+    "yellow_cards_count": 5,
+    "red_cards_count": 1,
+    "cards_validation": "Colores explícitos en atributos de imágenes",
+    "official_url": "https://www.fiflp.com/pnfg/NPcd/NFG_CmpPartido?CodActa=266462&cod_primaria=1000120",
+    "date": "30-10-2026",
+    "verified_at": "2026-12-07T18:44:23+00:00"
+  },
+  "271216": {
+    "validated": true,
+    "yellow_cards_count": 4,
+    "red_cards_count": 0,
+    "cards_validation": "Colores explícitos en atributos de imágenes",
+    "official_url": "https://www.fiflp.com/pnfg/NPcd/NFG_CmpPartido?CodActa=271216&cod_primaria=1000120",
+    "date": "30-10-2026",
+    "verified_at": "2026-12-07T18:44:24+00:00"
+  },
+  "264329": {
+    "validated": true,
+    "yellow_cards_count": 1,
+    "red_cards_count": 0,
+    "cards_validation": "Colores explícitos en atributos de imágenes",
+    "official_url": "https://www.fiflp.com/pnfg/NPcd/NFG_CmpPartido?CodActa=264329&cod_primaria=1000120",
+    "date": "30-10-2026",
+    "verified_at": "2026-12-07T18:44:24+00:00"
+  },
+  "267724": {
+    "validated": true,
+    "yellow_cards_count": 10,
+    "red_cards_count": 0,
+    "cards_validation": "Colores explícitos en atributos de imágenes",
+    "official_url": "https://www.fiflp.com/pnfg/NPcd/NFG_CmpPartido?CodActa=267724&cod_primaria=1000120",
+    "date": "30-10-2026",
+    "verified_at": "2026-12-07T18:44:25+00:00"
   }
 }
