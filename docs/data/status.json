@@ -1,12 +1,12 @@
 {
   "state": "ok",
-  "checked_at": "2026-12-10T13:07:14+00:00",
+  "checked_at": "2026-12-10T15:20:45+00:00",
   "interval_minutes": 30,
   "error": null,
-  "updated_at": "2026-12-03T14:05:44+00:00",
-  "page_count": 46,
-  "game_count": 297,
-  "competition_count": 42,
-  "sha256": "b5f26be7938c0fa3c3d3cf99898aee1b6b9382f33f7abca0cad71ca128b1e94b",
+  "updated_at": "2026-12-10T15:20:47+00:00",
+  "page_count": 76,
+  "game_count": 648,
+  "competition_count": 66,
+  "sha256": "a30613a352ff58f62321bd19fdedf95529691ded982cc95e445010bccb3f95c7",
   "note": "Datos iniciales importados del PDF facilitado. Descarga automática aún no validada."
 }
