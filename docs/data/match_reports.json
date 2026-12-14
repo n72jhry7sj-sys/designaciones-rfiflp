@@ -18463,5 +18463,14 @@
     "official_url": "https://www.fiflp.com/pnfg/NPcd/NFG_CmpPartido?CodActa=278529&cod_primaria=1000120",
     "date": "07-11-2026",
     "verified_at": "2026-12-13T14:53:15+00:00"
+  },
+  "281858": {
+    "validated": true,
+    "yellow_cards_count": 3,
+    "red_cards_count": 0,
+    "cards_validation": "Colores explícitos en atributos de imágenes",
+    "official_url": "https://www.fiflp.com/pnfg/NPcd/NFG_CmpPartido?CodActa=281858&cod_primaria=1000120",
+    "date": "31-10-2026",
+    "verified_at": "2026-12-14T09:21:42+00:00"
   }
 }
