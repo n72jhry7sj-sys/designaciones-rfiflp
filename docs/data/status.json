@@ -1,12 +1,12 @@
 {
-  "state": "error",
-  "checked_at": "2026-12-17T11:34:51+00:00",
+  "state": "ok",
+  "checked_at": "2026-12-17T12:09:53+00:00",
   "interval_minutes": 30,
-  "error": "El enlace de descarga del documento 1059902 no devolvió un PDF.",
-  "updated_at": "2026-12-10T15:20:47+00:00",
-  "page_count": 76,
-  "game_count": 648,
-  "competition_count": 66,
-  "sha256": "a30613a352ff58f62321bd19fdedf95529691ded982cc95e445010bccb3f95c7",
+  "error": null,
+  "updated_at": "2026-12-17T12:09:54+00:00",
+  "page_count": 74,
+  "game_count": 637,
+  "competition_count": 63,
+  "sha256": "efab40e89a596867d2d67f1713556e3b56f46e178fb652d64de2fae775b2727f",
   "note": "Datos iniciales importados del PDF facilitado. Descarga automática aún no validada."
 }
