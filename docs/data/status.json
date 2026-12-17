@@ -1,6 +1,6 @@
 {
   "state": "error",
-  "checked_at": "2026-12-17T07:55:46+00:00",
+  "checked_at": "2026-12-17T08:48:29+00:00",
   "interval_minutes": 30,
   "error": "El enlace de descarga del documento 1059902 no devolvió un PDF.",
   "updated_at": "2026-12-10T15:20:47+00:00",
