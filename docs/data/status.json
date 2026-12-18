@@ -1,8 +1,8 @@
 {
-  "state": "error",
-  "checked_at": "2026-12-18T04:44:15+00:00",
+  "state": "ok",
+  "checked_at": "2026-12-18T05:39:16+00:00",
   "interval_minutes": 30,
-  "error": "El enlace de descarga del documento 1059902 no devolvió un PDF.",
+  "error": null,
   "updated_at": "2026-12-17T12:09:54+00:00",
   "page_count": 74,
   "game_count": 637,
