@@ -1,34 +1,41 @@
 {
-  "cursor": 2935,
+  "cursor": 2975,
   "total_unique_games": 4309,
   "checked_this_run": 17,
-  "verified_this_run": 0,
+  "verified_this_run": 2,
   "network_errors": 0,
-  "verified_total": 2135,
-  "last_checked_at": "2026-12-30T03:46:11+00:00",
+  "verified_total": 2137,
+  "last_checked_at": "2026-12-30T11:20:21+00:00",
   "samples": [
     {
-      "code": "287310",
+      "code": "268101",
       "reason": "Sin ficha completa o sección Tarjetas",
       "card_icon_examples": []
     },
     {
-      "code": "281224",
+      "code": "282437",
+      "reason": "No hay tarjetas de color verificable: no inferir cero desde el HTML",
+      "card_icon_examples": [
+        {
+          "src": "https://fileslaspalmas.filesnovanet.es/pnfg/img/web_responsive_2/ESP/tarj_roja.gif",
+          "alt": "",
+          "class": [],
+          "style": ""
+        }
+      ]
+    },
+    {
+      "code": "282769",
       "reason": "Sin ficha completa o sección Tarjetas",
       "card_icon_examples": []
     },
     {
-      "code": "269321",
+      "code": "286479",
       "reason": "Sin ficha completa o sección Tarjetas",
       "card_icon_examples": []
     },
     {
-      "code": "286185",
-      "reason": "Sin ficha completa o sección Tarjetas",
-      "card_icon_examples": []
-    },
-    {
-      "code": "285365",
+      "code": "289259",
       "reason": "Sin ficha completa o sección Tarjetas",
       "card_icon_examples": []
     }
